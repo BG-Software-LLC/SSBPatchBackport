@@ -10,7 +10,7 @@ import org.bukkit.event.Listener;
 
 public class PatchBackportModule extends PluginModule {
 
-    private static final int SUPPORTED_API_VERSION = 18;
+    private static final int SUPPORTED_API_VERSION = 9;
 
     private static PatchBackportModule instance;
 
